@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kesuma Tech Nusantara</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+<div class="popup-content">
+<h2>Welcome To Kesuma Tech Nusantara</h2>
+<p>Silakan masukkan nama Anda</p>
+<input type="text" id="popupNama" placeholder="Masukkan Nama">
+<button onclick="simpanNama()">Masuk</button>
+</div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+<div class="logo">Kesuma Tech Nusantara</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#profile">Our Profile</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#message">Message Us</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+<h1 id="welcome">Hi, Welcome To Kesuma Tech Nusantara</h1>
+<p>Enterprise Website Development Company</p>
+</section>
+
+<!-- HEADQUARTER -->
+<section class="dark-section">
+<h2>Our Headquarters</h2>
+<div class="hq">
+<div class="circle">
+<h3>Bandung</h3>
+<p>Creative Digital Hub</p>
+</div>
+<div class="circle">
+<h3>Lubuklinggau</h3>
+<p>Regional Office</p>
+</div>
+<div class="circle">
+<h3>Jakarta</h3>
+<p>Business Partner Office</p>
+</div>
+</div>
+</section>
+
+<!-- PROFILE -->
+<section id="profile">
+<h2>About Company</h2>
+<p>
+Kesuma Tech Nusantara adalah startup teknologi yang berfokus pada
+pengembangan website enterprise untuk perusahaan besar di Indonesia.
+</p>
+
+<h3>Vision</h3>
+<p>Menjadi perusahaan digital berbasis nilai budaya yang mendunia.</p>
+
+<h3>Mission</h3>
+<p>Menyediakan solusi website profesional, aman, scalable dan elegan.</p>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="dark-section">
+<h2>Portfolio</h2>
+
+<div class="portfolio-grid">
+<div class="portfolio-box">Corporate Website Project</div>
+<div class="portfolio-box">Enterprise Web Application</div>
+<div class="portfolio-box">Company Branding Website</div>
+</div>
+
+</section>
+
+<!-- MESSAGE -->
+<section id="message">
+<h2>Message Us</h2>
+
+<div class="form-area">
+
+<form onsubmit="return submitForm()">
+
+<input type="text" id="nama" placeholder="Nama">
+
+<input type="date" id="tanggal">
+
+<div class="radio-group">
+<label><input type="radio" name="gender" value="Laki-Laki"> Laki-Laki</label>
+<label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+</div>
+
+<textarea id="pesan" placeholder="Pesan"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<div class="result">
+<p id="hasil"></p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Kesuma Tech Nusantara | Founded by Aldi Wilang Kesuma</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
