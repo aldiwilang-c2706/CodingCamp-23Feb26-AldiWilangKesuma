@@ -1,10 +1,8 @@
-// TAMPILKAN POPUP SETIAP REFRESH
 window.onload = function(){
     document.getElementById("popup").style.display = "flex";
 };
 
 
-// SIMPAN NAMA DARI POPUP
 function simpanNama(){
 
 let nama = document.getElementById("popupNama").value;
@@ -22,7 +20,6 @@ document.getElementById("popup").style.display="none";
 }
 
 
-// FORMAT TANGGAL JADI DD-MM-YYYY
 function formatTanggal(inputTanggal){
 
 let dateObj = new Date(inputTanggal);
@@ -31,7 +28,6 @@ let hari = dateObj.getDate();
 let bulan = dateObj.getMonth() + 1;
 let tahun = dateObj.getFullYear();
 
-// Tambah 0 jika < 10
 if(hari < 10){
     hari = "0" + hari;
 }
@@ -43,7 +39,6 @@ return hari + "-" + bulan + "-" + tahun;
 }
 
 
-// FORMAT CURRENT TIME RAPI
 function formatCurrentTime(){
 
 let now = new Date();
@@ -56,7 +51,6 @@ let jam = now.getHours();
 let menit = now.getMinutes();
 let detik = now.getSeconds();
 
-// Tambah 0 jika < 10
 if(hari < 10) hari = "0" + hari;
 if(bulan < 10) bulan = "0" + bulan;
 if(jam < 10) jam = "0" + jam;
@@ -68,7 +62,6 @@ return hari + "-" + bulan + "-" + tahun +
 }
 
 
-// FORM VALIDATION
 function submitForm(){
 
 let nama = document.getElementById("nama").value;
@@ -82,10 +75,8 @@ alert("Semua field wajib diisi!");
 return false;
 }
 
-// Format tanggal lahir
 let tanggalRapi = formatTanggal(tanggal);
 
-// Format current time
 let waktuRapi = formatCurrentTime();
 
 document.getElementById("hasil").innerHTML =
@@ -96,4 +87,5 @@ document.getElementById("hasil").innerHTML =
 "Pesan : " + pesan;
 
 return false;
+
 }
